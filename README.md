@@ -1,4 +1,4 @@
-live link: https://researchmind9.streamlit.app/
+Demo: https://researchmind9.streamlit.app/
  
  ResearchMind
 
